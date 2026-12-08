@@ -7,6 +7,12 @@
 - BA (Hons) AHCC（應用及人本計算學（榮譽）文學士），現稱應用計算（AC），經認證等同於應用計算理學士
 - 香港恆生大學資料科學與人工智慧碩士
 
+## 🏅 認證證書
+
+<a href="https://www.boot.dev/certificates/c288ebff-d528-4f4e-ac1d-5d7a455d69c2"><img src="https://api.boot.dev/v1/static/certificate/c288ebff-d528-4f4e-ac1d-5d7a455d69c2" width="360" alt="Boot.dev — Learn C 結業證書"></a>
+
+[Boot.dev](https://www.boot.dev) · *Learn C* · 2026 年 12 月
+
 ## 🔧 技術與工具
 ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
 ![ASP.Net](https://img.shields.io/badge/-ASP.Net-512BD4?style=flat-square&logo=.net&logoColor=white)

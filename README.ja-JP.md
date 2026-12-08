@@ -8,6 +8,12 @@
   *(※現在は応用コンピューティングに改称され、理学士（BSc）相当の課程として認定されています)*
 - **香港恒生大学 データサイエンス・AI理学修士課程**
 
+## 🏅 資格・認定
+
+<a href="https://www.boot.dev/certificates/c288ebff-d528-4f4e-ac1d-5d7a455d69c2"><img src="https://api.boot.dev/v1/static/certificate/c288ebff-d528-4f4e-ac1d-5d7a455d69c2" width="360" alt="Boot.dev — Learn C 修了証"></a>
+
+[Boot.dev](https://www.boot.dev) · *Learn C* · 2026年12月
+
 ## 🔧 テクノロジーとツール
 ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
 ![ASP.Net](https://img.shields.io/badge/-ASP.Net-512BD4?style=flat-square&logo=.net&logoColor=white)

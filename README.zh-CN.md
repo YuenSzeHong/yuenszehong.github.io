@@ -7,6 +7,12 @@
 - BA (Hons) AHCC（应用及人本计算学（荣誉）文学士），现称应用计算（AC），经认证等同于应用计算理学学士
 - 香港恒生大学数据科学与人工智能硕士
 
+## 🏅 认证证书
+
+<a href="https://www.boot.dev/certificates/c288ebff-d528-4f4e-ac1d-5d7a455d69c2"><img src="https://api.boot.dev/v1/static/certificate/c288ebff-d528-4f4e-ac1d-5d7a455d69c2" width="360" alt="Boot.dev — Learn C 结业证书"></a>
+
+[Boot.dev](https://www.boot.dev) · *Learn C* · 2026 年 12 月
+
 ## 🔧 技术与工具
 ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
 ![ASP.Net](https://img.shields.io/badge/-ASP.Net-512BD4?style=flat-square&logo=.net&logoColor=white)

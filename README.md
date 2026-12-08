@@ -7,6 +7,12 @@ Software developer with experience in enterprise systems, web applications, and 
 - BA (Hons) in Applied and Human-Centred Computing (AHCC), now known as Applied Computing (AC), certified as equivalent to a BSc in Applied Computing.
 - MSc in Data Science and Artificial Intelligence at Hang Seng University of Hong Kong.
 
+## 🏅 Certifications
+
+<a href="https://www.boot.dev/certificates/c288ebff-d528-4f4e-ac1d-5d7a455d69c2"><img src="https://api.boot.dev/v1/static/certificate/c288ebff-d528-4f4e-ac1d-5d7a455d69c2" width="360" alt="Boot.dev — Learn C certificate"></a>
+
+[Boot.dev](https://www.boot.dev) · *Learn C* · December 2026
+
 ## 🔧 Technologies & Tools
 ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
 ![ASP.Net](https://img.shields.io/badge/-ASP.Net-512BD4?style=flat-square&logo=.net&logoColor=white)
