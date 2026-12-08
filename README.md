@@ -59,23 +59,27 @@ Software developer with experience in enterprise systems, web applications, and 
 
 ## 💼 Experience
 
-- **Analyst Programmer** @ Tung Wah Group of Hospitals (2024-2025)
+- **Student Research Assistant** @ GILT Research Centre, Hang Seng University of Hong Kong (Oct 2025 – Nov 2025)
+  - Designed media content promoting GILT technology across social media
+
+- **Programmer** @ Automated Systems (H.K.) Limited (Mar 2025 – May 2025)
+  - Seconded to the Census and Statistics Department; system testing for the HKSAR Population Census project
+
+- **Analyst Programmer** @ Tung Wah Group of Hospitals, IT Department (Dec 2024 – Feb 2025)
   - ASP.Net enterprise system development
   - MS SQL Server database design and optimization
 
-- **Programmer** @ Census and Statistics Department (2025)
-  - Data processing and automation
+- **Computer Technician II** @ The Chinese University of Hong Kong (Jul 2024 – Dec 2024)
+  - Frontline support for departmental desktop systems
+  - Hardware/software installation and maintenance; computer laboratory operations
 
-- **Computer Technician II** @ CUHK SYEEM (2024)
-  - Frontline support and system maintenance
-  - Hardware/software installation
+- **Web Development Intern** @ HKSAR Government (2022 – 2023)
+  - CEDD: built a C#/ASP.NET report generator with MySQL
+  - EMSD: converted IoT time-series data from InfluxDB to TimescaleDB using TypeScript
 
-- **Web Developer** @ Electrical and Mechanical Services Department (2023)
-  - Data conversion from InfluxDB to TimescaleDB using TypeScript
-
-- **Student Tutor** @ Hang Seng University (2022-2023)
-  - Taught programming skills
-  - Developed 2-class image recognition app using Python, Keras, QT5
+- **Student Tutor** @ Hang Seng University of Hong Kong (Oct 2022 – Jul 2023)
+  - Taught programming skills and invigilated examinations
+  - Developed a 2-class image recognition app using Python, Keras, Qt5
 
 ## 📚 Projects
 
