@@ -13,6 +13,10 @@
 
 [Boot.dev](https://www.boot.dev) · *Learn C* · 2026 年 12 月
 
+<a href="https://www.boot.dev/certificates/b0f99b59-3e14-42a2-939e-051c33f65c1f"><img src="https://api.boot.dev/v1/static/certificate/b0f99b59-3e14-42a2-939e-051c33f65c1f" width="360" alt="Boot.dev — Learn Linux 结业证书"></a>
+
+[Boot.dev](https://www.boot.dev) · *Learn Linux* · 2026 年 12 月
+
 ## 🔧 技术与工具
 ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
 ![ASP.Net](https://img.shields.io/badge/-ASP.Net-512BD4?style=flat-square&logo=.net&logoColor=white)
