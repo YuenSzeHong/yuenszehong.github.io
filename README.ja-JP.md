@@ -18,6 +18,10 @@
 
 [Boot.dev](https://www.boot.dev) · *Learn Linux* · 2026年12月
 
+<a href="https://www.boot.dev/certificates/f31162e0-913e-4176-8bcc-c32a312e53a2"><img src="https://api.boot.dev/v1/static/certificate/f31162e0-913e-4176-8bcc-c32a312e53a2" width="360" alt="Boot.dev — Learn Memory Management in C 修了証"></a>
+
+[Boot.dev](https://www.boot.dev) · *Learn Memory Management in C* · 2026年12月
+
 ## 🔧 テクノロジーとツール
 ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
 ![ASP.Net](https://img.shields.io/badge/-ASP.Net-512BD4?style=flat-square&logo=.net&logoColor=white)
