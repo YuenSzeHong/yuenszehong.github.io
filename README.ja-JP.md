@@ -6,7 +6,7 @@
 
 - **香港恒生大学 応用・人間中心コンピューティング（名誉）文学士課程**
   *(※現在は応用コンピューティングに改称され、理学士（BSc）相当の課程として認定されています)*
-- **香港恒生大学 データサイエンス・AI理学修士課程**
+- **香港恒生大学 データサイエンス・AI理学修士課程（2026年修了）**
 
 ## 🏅 資格・認定
 
@@ -23,6 +23,7 @@
 [Boot.dev](https://www.boot.dev) · *Learn Memory Management in C* · 2026年12月
 
 ## 🔧 テクノロジーとツール
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
 ![ASP.Net](https://img.shields.io/badge/-ASP.Net-512BD4?style=flat-square&logo=.net&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
@@ -47,7 +48,7 @@
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 **バックエンド & Web**
-- C# (ASP.NET)、Node.js (Express)、Python
+- Java、Python、C# (ASP.NET)、Node.js (Express)
 - MS SQL Server、MySQL、PostgreSQL
 
 **フロントエンド**
@@ -64,8 +65,8 @@
 
 ## 💼 職歴・キャリア
 
-- **学生リサーチアシスタント** @ 香港恒生大学 GILT研究センター (2025年10月 – 11月)
-  - GILT技術の広報向けソーシャルメディアコンテンツを制作
+- **個人家庭教師（プログラミング・数学）** @ 自営業 (2026年7月 – 現在)
+  - プログラミングと数学のマンツーマン指導
 
 - **プログラマー** @ Automated Systems (H.K.) Limited (2025年3月 – 5月)
   - 政府統計処に出向し、香港人口センサスプロジェクトのシステムテストを担当
@@ -89,7 +90,7 @@
 ## 📚 主なプロジェクト
 
 - **ローカルAIインフラストラクチャの構築** (Python, Docker, vLLM)
-  - マルチGPU環境における推論の最適化
+  - シングルGPU（RTX 5070 Ti 16GB）環境における推論の最適化
   - Ollamaを活用したスタンドアロン環境でのプライベートLLMデプロイ
 
 - **FODプレミアム 抽出API** (TypeScript, Node.js)
@@ -113,7 +114,7 @@
 ## 🎉 楽しい事実 (Fun Facts)
 
 - **Minecraftが原点：** 私のコーディングへの情熱はマイクラから始まりました。現在はレッドストーン回路の代わりに、自宅でローカルAIインフラを構築しています。
-- **自宅LLMラボ：** 自宅でプライベートなLLMラボを運用中。RTX 50シリーズなどの環境で、マルチGPU推論最適化を日々楽しんでいます（vLLM、Ollama等）。
+- **自宅LLMラボ：** 自宅でプライベートなLLMラボを運用中。RTX 5070 Ti 16GBのシングルGPU環境で、推論最適化を日々楽しんでいます（vLLM、Ollama等）。
 - **アニメ・マンガ好き：** 日常系、アウトドア系、コメディ系の作品をこよなく愛しています。
 - **G-Ballトレーナーへの道：** 日本のG-Ball（ジムナスティックボール）トレーニングシステムを実践中。インストラクター資格の取得を目指してトレーニングしています。
 - **いつでもお声がけください：** ITインフラの最適化、ローカルLLMのデプロイ、あるいはバランスボールのエクササイズテクニックについて語り合える仲間をいつでも募集中です！

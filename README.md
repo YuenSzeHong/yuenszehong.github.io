@@ -5,7 +5,7 @@ _Read this in other languages: [简体中文](README.zh-CN.md), [廣東話（香
 Software developer with experience in enterprise systems, web applications, and AI infrastructure.
 
 - BA (Hons) in Applied and Human-Centred Computing (AHCC), now known as Applied Computing (AC), certified as equivalent to a BSc in Applied Computing.
-- MSc in Data Science and Artificial Intelligence at Hang Seng University of Hong Kong.
+- MSc in Data Science and Artificial Intelligence, Hang Seng University of Hong Kong (2026).
 
 ## 🏅 Certifications
 
@@ -22,6 +22,7 @@ Software developer with experience in enterprise systems, web applications, and 
 [Boot.dev](https://www.boot.dev) · *Learn Memory Management in C* · December 2026
 
 ## 🔧 Technologies & Tools
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
 ![ASP.Net](https://img.shields.io/badge/-ASP.Net-512BD4?style=flat-square&logo=.net&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
@@ -46,7 +47,7 @@ Software developer with experience in enterprise systems, web applications, and 
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 **Backend & Web**
-- C# ASP.Net, Node.js, Express, Python
+- Java, Python, C# ASP.Net, Node.js/Express
 - MS SQL Server, MySQL, PostgreSQL
 
 **Frontend**
@@ -63,8 +64,8 @@ Software developer with experience in enterprise systems, web applications, and 
 
 ## 💼 Experience
 
-- **Student Research Assistant** @ GILT Research Centre, Hang Seng University of Hong Kong (Oct 2025 – Nov 2025)
-  - Designed media content promoting GILT technology across social media
+- **Private Tutor (Programming and Mathematics)** @ Self-employed (Jul 2026 – Present)
+  - One-to-one tutoring in programming and mathematics
 
 - **Programmer** @ Automated Systems (H.K.) Limited (Mar 2025 – May 2025)
   - Seconded to the Census and Statistics Department; system testing for the HKSAR Population Census project
@@ -88,7 +89,7 @@ Software developer with experience in enterprise systems, web applications, and 
 ## 📚 Projects
 
 - **Local AI Infrastructure** (Python, Docker, vLLM)
-  - Multi-GPU inference optimization
+  - Single-GPU inference optimization (RTX 5070 Ti 16GB)
   - Private LLM deployment with Ollama
 
 - **FOD Premium Extraction API** (TypeScript, Node.js)
@@ -112,7 +113,7 @@ Seeking positions in:
 ## 🎉 Fun Facts
 
 - Minecraft ignited my passion for coding; now I build local AI infrastructure instead of redstone circuits.
-- I run a private LLM lab at home with multi-GPU inference optimization (vLLM, Ollama, RTX 50-series).
+- I run a private LLM lab at home with single-GPU inference optimization (vLLM, Ollama, RTX 5070 Ti 16GB).
 - Anime and manga enthusiast, with a focus on slice-of-life, outdoor, and comedy series.
 - Studying Japanese G-Ball (gymnastic ball) training system, working toward instructor certification.
 - I enjoy discussing IT infrastructure, local AI deployment, and exercise ball techniques with fellow enthusiasts.

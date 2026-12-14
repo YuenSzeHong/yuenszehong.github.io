@@ -5,7 +5,7 @@
 擁有企業系統、Web應用同AI基礎設施經驗嘅軟件開發者。
 
 - BA (Hons) AHCC（應用及人本計算學（榮譽）文學士），現稱應用計算（AC），經認證等同於應用計算理學學士
-- 香港恒生大學數據科學同人工智能碩士
+- 香港恒生大學數據科學同人工智能碩士（2026）
 
 ## 🏅 認證證書
 
@@ -22,6 +22,7 @@
 [Boot.dev](https://www.boot.dev) · *Learn Memory Management in C* · 2026 年 12 月
 
 ## 🔧 技術同工具
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
 ![ASP.Net](https://img.shields.io/badge/-ASP.Net-512BD4?style=flat-square&logo=.net&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
@@ -46,7 +47,7 @@
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 **後端同Web**
-- C# ASP.Net、Node.js、Express、Python
+- Java、Python、C# ASP.Net、Node.js/Express
 - MS SQL Server、MySQL、PostgreSQL
 
 **前端**
@@ -63,8 +64,8 @@
 
 ## 💼 工作經驗
 
-- **學生研究助理** @ 香港恒生大學 GILT 研究中心 (2025 年 10 月 – 11 月)
-  - 設計宣傳 GILT 技術嘅社交媒體內容
+- **私人導師（編程同數學）** @ 自僱 (2026 年 7 月 – 至今)
+  - 一對一編程同數學輔導
 
 - **程序員** @ Automated Systems (H.K.) Limited (2025 年 3 月 – 5 月)
   - 派駐政府統計處，參與香港人口普查項目嘅系統測試
@@ -88,7 +89,7 @@
 ## 📚 項目
 
 - **本地AI基礎設施** (Python、Docker、vLLM)
-  - 多GPU推理優化
+  - 單GPU推理優化（RTX 5070 Ti 16GB）
   - 用Ollama進行私有LLM部署
 
 - **FOD保費提取API** (TypeScript、Node.js)
@@ -112,7 +113,7 @@
 ## 🎉 有趣嘅事實
 
 - Minecraft點燃咗我對編程嘅熱情；而家我搭建本地AI基礎設施而唔係紅石電路。
-- 我喺屋企運行一個私有LLM實驗室，進行多GPU推理優化（vLLM、Ollama、RTX 50系列）。
+- 我喺屋企運行一個私有LLM實驗室，進行單GPU推理優化（vLLM、Ollama、RTX 5070 Ti 16GB）。
 - 動漫同漫畫愛好者，偏好日常系、戶外系同喜劇類作品。
 - 正在學習日本G-Ball（健身球）訓練體系，努力獲得教練認證。
 - 鍾意同志同道合嘅人傾IT基礎設施、本地AI部署同健身球技巧。
