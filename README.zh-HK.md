@@ -21,6 +21,10 @@
 
 [Boot.dev](https://www.boot.dev) · *Learn Memory Management in C* · 2026 年 12 月
 
+<a href="https://www.boot.dev/certificates/27768b62-c181-44f5-8b36-3622e37e56c2"><img src="https://api.boot.dev/v1/static/certificate/27768b62-c181-44f5-8b36-3622e37e56c2" width="360" alt="Boot.dev — AI Coding with OpenCode 結業證書"></a>
+
+[Boot.dev](https://www.boot.dev) · *AI Coding with OpenCode* · 2026 年 12 月
+
 ## 🔧 技術同工具
 ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)

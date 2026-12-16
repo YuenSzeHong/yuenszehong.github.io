@@ -21,6 +21,10 @@ Software developer with experience in enterprise systems, web applications, and 
 
 [Boot.dev](https://www.boot.dev) · *Learn Memory Management in C* · December 2026
 
+<a href="https://www.boot.dev/certificates/27768b62-c181-44f5-8b36-3622e37e56c2"><img src="https://api.boot.dev/v1/static/certificate/27768b62-c181-44f5-8b36-3622e37e56c2" width="360" alt="Boot.dev — AI Coding with OpenCode certificate"></a>
+
+[Boot.dev](https://www.boot.dev) · *AI Coding with OpenCode* · December 2026
+
 ## 🔧 Technologies & Tools
 ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
